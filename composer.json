@@ -1,0 +1,61 @@
+{
+    "name": "danieledesantis/laravel-cloudflare-turnstile-react-blade",
+    "version": "1.0.0",
+    "description": "Cloudflare Turnstile integration for Laravel with support for React, Inertia.js and Blade",
+    "keywords": [
+        "laravel",
+        "cloudflare",
+        "turnstile",
+        "laravel-cloudflare-turnstile",
+        "captcha",
+        "security",
+        "inertia",
+        "react",
+        "laravel-cloudflare-turnstile-react",
+        "laravel-cloudflare-turnstile-react-blade"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Daniele De Santis",
+            "email": "info@danieledesantis.net"
+        }
+    ],
+    "require": {
+        "php": "^8.1|^8.2|^8.3",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0|^11.0",
+        "mockery/mockery": "^1.5|^1.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "DanieleDeSantis\\LaravelTurnstile\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DanieleDeSantis\\LaravelTurnstile\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "DanieleDeSantis\\LaravelTurnstile\\TurnstileServiceProvider"
+            ],
+            "aliases": {
+                "Turnstile": "DanieleDeSantis\\LaravelTurnstile\\Facades\\Turnstile"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
